@@ -33,6 +33,77 @@
     });
   }
 
+  // E-mailadres kopiëren naar klembord
+  const copyEmailBtn = document.getElementById("copy-email-btn");
+  const copyEmailLabel = document.getElementById("copy-email-label");
+  const copyEmailStatus = document.getElementById("copy-email-status");
+
+  if (copyEmailBtn && copyEmailLabel) {
+    let resetTimer;
+    copyEmailBtn.addEventListener("click", async () => {
+      const email = copyEmailBtn.getAttribute("data-copy-email");
+      if (!email) return;
+
+      try {
+        await navigator.clipboard.writeText(email);
+      } catch {
+        const tempInput = document.createElement("input");
+        tempInput.value = email;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand("copy");
+        document.body.removeChild(tempInput);
+      }
+
+      copyEmailLabel.textContent = "Gekopieerd!";
+      copyEmailBtn.classList.add("border-emerald-300", "bg-emerald-50", "text-emerald-700");
+      if (copyEmailStatus) {
+        copyEmailStatus.textContent = `${email} is gekopieerd naar het klembord.`;
+      }
+
+      window.clearTimeout(resetTimer);
+      resetTimer = window.setTimeout(() => {
+        copyEmailLabel.textContent = "Kopieer";
+        copyEmailBtn.classList.remove("border-emerald-300", "bg-emerald-50", "text-emerald-700");
+        if (copyEmailStatus) copyEmailStatus.textContent = "";
+      }, 2000);
+    });
+  }
+
+  // Actieve navigatielink highlighten tijdens scrollen
+  const navLinks = document.querySelectorAll('header nav a.nav-link[href^="#"], #mobile-menu a.mobile-nav-link[href^="#"]');
+  const observedSections = document.querySelectorAll("main section[id]");
+
+  if (navLinks.length > 0 && observedSections.length > 0 && "IntersectionObserver" in window) {
+    function setActiveLink(sectionId) {
+      navLinks.forEach((link) => {
+        const isActive = link.getAttribute("href") === `#${sectionId}`;
+        link.classList.toggle("text-brand-accent", isActive);
+        link.classList.toggle("font-semibold", isActive);
+        link.classList.toggle("text-text-body", !isActive);
+        if (isActive) {
+          link.setAttribute("aria-current", "location");
+        } else {
+          link.removeAttribute("aria-current");
+        }
+      });
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+        if (visible.length > 0) {
+          setActiveLink(visible[0].target.id);
+        }
+      },
+      { rootMargin: "-25% 0px -55% 0px", threshold: [0.1, 0.35, 0.6] }
+    );
+
+    observedSections.forEach((section) => observer.observe(section));
+  }
+
   // Automatische voorselectie in het contactformulier vanuit pakketknoppen
   const onderwerpSelect = document.getElementById("onderwerp");
   const berichtTextarea = document.getElementById("bericht");

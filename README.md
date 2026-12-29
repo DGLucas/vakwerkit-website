@@ -57,6 +57,19 @@ Vervang dit door je eigen Formspree-URL of API-endpoint en pas `js/main.js` aan 
    - Plaats (met akkoord van de klant) subtiel *"Website door Vakwerk IT"* in de footer van websites die je bouwt.
    - Overweeg gratis vermeldingen op lokale ondernemersgidsen of bij sport-/buurtverenigingen.
 
+## Cache & versienummers bij aanpassingen
+
+In `_headers` staan langdurige cache-headers voor `/css/*` en `/js/*` (`immutable`, 1 jaar). De HTML zelf wordt altijd vers opgehaald (`max-age=0, must-revalidate`).
+
+Pas je `css/styles.css` of `js/main.js` aan? Verhoog dan het versienummer in `index.html` en `404.html`:
+
+```html
+<link rel="stylesheet" href="css/styles.css?v=2" />
+<script src="js/main.js?v=2" defer></script>
+```
+
+Zo zien alle bezoekers direct de nieuwe versie zonder oude bestanden in de cache.
+
 ## Lokaal bekijken
 
 Open `index.html` rechtstreeks in een browser of gebruik een lokale statische server (bijv. VS Code Live Server).
