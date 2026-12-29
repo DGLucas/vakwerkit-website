@@ -1,0 +1,48 @@
+# Vakwerk IT Website
+
+Statische one-pager website voor **Vakwerk IT** (regio Zwolle), gebouwd volgens `website_spec.md`.
+
+## Overzicht
+
+- **Stack:** HTML5, Tailwind CSS v4 (Play CDN), custom CSS3 en lichtgewicht vanilla JavaScript
+- **Snel & privacyvriendelijk:** Geen zware frameworks, geen tracking cookies, geen woonadres/straatnaam vermeld
+- **Responsive & toegankelijk:** Mobile-first ontwerp, sticky header, mobiel hamburger-menu, skip link en ARIA-ondersteuning
+- **Visuele identiteit:** Diep donkerblauw (`#0F172A`) en helder cyaan/blauw (`#0284C7`)
+
+## Bestandsstructuur
+
+```text
+.
+├── index.html                  # Volledige one-pager website
+├── css/
+│   └── styles.css              # Aanvullende CSS3 (hero-raster, validatie, reduced motion)
+├── js/
+│   └── main.js                 # Mobiel menu, formuliervalidatie & modals
+├── assets/
+│   ├── logo-vakwerkit.png      # Bijgesneden tekstlogo (Canva)
+│   ├── logo.png                # Originele logo-export (Canva)
+│   ├── favicon.png             # Favicon 512x512 (Canva)
+│   ├── favicon-32x32.png       # Favicon 32x32
+│   └── apple-touch-icon.png    # Apple touch icon 180x180
+├── website_spec.md             # Projectspecificatie
+└── .gitignore
+```
+
+## Canva-ontwerpen
+
+- **Tekstlogo ("Vakwerk IT"):** [Open in Canva](https://canva.link/x7dqp9h8izxwxz0)
+- **Favicon:** [Open in Canva](https://canva.link/uy857ge6jqfx3xf)
+
+## Contactformulier koppelen
+
+In `index.html` staat een placeholder-endpoint op het `<form>`:
+
+```html
+action="https://formspree.io/f/VERVANG-DIT-MET-JOUW-ID"
+```
+
+Vervang dit door je eigen Formspree-URL of API-endpoint en pas `js/main.js` aan om een echte `POST`-request te versturen zodra de site live staat.
+
+## Lokaal bekijken
+
+Open `index.html` rechtstreeks in een browser of gebruik een lokale statische server (bijv. VS Code Live Server).
