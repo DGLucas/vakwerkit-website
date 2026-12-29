@@ -1,6 +1,12 @@
 (() => {
   "use strict";
 
+  // Automatisch actueel copyrightjaar
+  const yearEl = document.getElementById("copyright-year");
+  if (yearEl) {
+    yearEl.textContent = String(new Date().getFullYear());
+  }
+
   // Mobiel hamburger-menu
   const menuToggle = document.getElementById("menu-toggle");
   const mobileMenu = document.getElementById("mobile-menu");
