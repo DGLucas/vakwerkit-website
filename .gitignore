@@ -1,0 +1,19 @@
+# Besturingssysteem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & tijdelijke bestanden
+*.log
+tmp/
+temp/
+
+# Eventuele lokale env-bestanden
+.env
+.env.local
