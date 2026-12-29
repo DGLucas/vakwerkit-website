@@ -72,7 +72,7 @@
   - Inhoud: Afgestemd op het aantal gebruikers en jouw wensen. Eerlijke tarieven zonder verborgen kosten.
   - Knop: `Vraag een voorstel aan`
 
-*Kleine voetnoot:* Eenmalige opzetkosten voor een nieuwe website op basis van jouw wensen (vanaf € 495 excl. btw).
+*Kleine voetnoot:* Eenmalige opzetkosten voor een nieuwe website op basis van jouw wensen (vanaf € 595 excl. btw).
 
 ### E. Waarom Vakwerk IT? (`#over` - 3 korte kernpunten)
 - **Eén vast aanspreekpunt:** Je krijgt direct degene aan de lijn die het ook voor je oplost.
