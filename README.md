@@ -44,6 +44,19 @@ action="https://formspree.io/f/VERVANG-DIT-MET-JOUW-ID"
 
 Vervang dit door je eigen Formspree-URL of API-endpoint en pas `js/main.js` aan om een echte `POST`-request te versturen zodra de site live staat.
 
+## Checklist na livegang (Lokale vindbaarheid)
+
+1. **Google Bedrijfsprofiel (servicegebied-bedrijf):**
+   - Stel in als *servicegebied* (`Zwolle`, `Hattem`, `Kampen`, `Meppel` e.o.) en **verberg je huisadres**.
+   - Kies categorie *IT-servicebedrijf* / *Websitebouwer*, voeg je diensten, logo en beschrijving toe.
+   - Vraag iedere klant via de korte reviewlink om een eerlijke Google-review en reageer altijd vriendelijk.
+2. **Google Search Console & Bing Webmaster Tools:**
+   - Meld `https://vakwerkit.nl/` gratis aan en dien `https://vakwerkit.nl/sitemap.xml` in.
+3. **Consistente vermelding & lokale backlinks:**
+   - Gebruik overal exact dezelfde bedrijfsnaam (`Vakwerk IT`), e-mail (`info@vakwerkit.nl`), telefoonnummer en domein (`vakwerkit.nl`).
+   - Plaats (met akkoord van de klant) subtiel *"Website door Vakwerk IT"* in de footer van websites die je bouwt.
+   - Overweeg gratis vermeldingen op lokale ondernemersgidsen of bij sport-/buurtverenigingen.
+
 ## Lokaal bekijken
 
 Open `index.html` rechtstreeks in een browser of gebruik een lokale statische server (bijv. VS Code Live Server).

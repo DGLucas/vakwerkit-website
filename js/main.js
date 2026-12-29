@@ -27,6 +27,29 @@
     });
   }
 
+  // Automatische voorselectie in het contactformulier vanuit pakketknoppen
+  const onderwerpSelect = document.getElementById("onderwerp");
+  const berichtTextarea = document.getElementById("bericht");
+  const naamVeld = document.getElementById("naam");
+
+  document.querySelectorAll("[data-subject]").forEach((trigger) => {
+    trigger.addEventListener("click", () => {
+      const subject = trigger.getAttribute("data-subject");
+      const prefill = trigger.getAttribute("data-prefill");
+
+      if (onderwerpSelect && subject) {
+        onderwerpSelect.value = subject;
+      }
+      if (berichtTextarea && prefill && !berichtTextarea.value.trim()) {
+        berichtTextarea.value = prefill;
+      }
+      // Geef browser even tijd om naar #contact te scrollen en focus daarna op naam
+      window.setTimeout(() => {
+        naamVeld?.focus({ preventScroll: true });
+      }, 350);
+    });
+  });
+
   // Client-side validatie + bevestiging voor contactformulier
   const form = document.getElementById("contact-form");
   const successBox = document.getElementById("form-success");
@@ -109,6 +132,14 @@
 
     form.addEventListener("submit", (event) => {
       event.preventDefault();
+
+      // Honeypot check tegen spambots
+      const honeypot = document.getElementById("website");
+      if (honeypot && honeypot.value.trim() !== "") {
+        form.classList.add("hidden");
+        successBox.classList.remove("hidden");
+        return;
+      }
 
       const validNaam = validateField(naamInput);
       const validEmail = validateField(emailInput);

@@ -1,0 +1,4 @@
+Contact: mailto:info@vakwerkit.nl
+Expires: 2027-12-29T23:59:59.000Z
+Preferred-Languages: nl, en
+Canonical: https://vakwerkit.nl/.well-known/security.txt
