@@ -54,8 +54,8 @@
    - *Bulletpoints:* Vast nummer op mobiel of laptop, Keuzemenu's & openingstijden, Makkelijk zelf schakelen bij drukte.
 
 4. **Ondersteuning & Maatwerk**
-   - *Beschrijving:* Een storing, netwerkprobleem of een specifieke IT-uitdaging? Wij denken praktisch mee en lossen het voor je op. Geen wachtrijen, maar direct één vast aanspreekpunt.
-   - *Bulletpoints:* Hulp op afstand of op locatie, Netwerken, wifi & werkplekken, Praktisch advies & oplossingen op maat.
+   - *Beschrijving:* Een storing, computerprobleem of een specifieke IT-uitdaging? Wij denken praktisch mee en lossen het voor je op. Geen wachtrijen, maar direct één vast aanspreekpunt.
+   - *Bulletpoints:* Hulp op afstand of op locatie, Werkplekken, laptops & software, Praktisch advies & oplossingen op maat.
 
 ### D. Transparante Tarieven / Pakketten (`#pakketten` - Alleen als indicatie voor Websites)
 *Titel:* Duidelijk en transparant
