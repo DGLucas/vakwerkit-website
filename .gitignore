@@ -9,6 +9,9 @@ desktop.ini
 *.swp
 *.swo
 
+# Node.js
+node_modules/
+
 # Logs & tijdelijke bestanden
 *.log
 tmp/

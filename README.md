@@ -4,8 +4,9 @@ Statische one-pager website voor **Vakwerk IT** (regio Zwolle), gebouwd volgens 
 
 ## Overzicht
 
-- **Stack:** HTML5, Tailwind CSS v4 (Play CDN), custom CSS3 en lichtgewicht vanilla JavaScript
-- **Snel & privacyvriendelijk:** Geen zware frameworks, geen tracking cookies, geen woonadres/straatnaam vermeld
+- **Stack:** HTML5, gecompileerde Tailwind CSS v4 (CLI), custom CSS3 en lichtgewicht vanilla JavaScript
+- **Snel & privacyvriendelijk:** Geen runtime CSS-CDN, geen tracking cookies, geen woonadres/straatnaam vermeld
+- **SEO & security:** Canonical URL, absolute Open Graph-afbeelding, `robots.txt`, `sitemap.xml` en `_headers` (CSP/HSTS/X-Frame-Options)
 - **Responsive & toegankelijk:** Mobile-first ontwerp, sticky header, mobiel hamburger-menu, skip link en ARIA-ondersteuning
 - **Visuele identiteit:** Diep donkerblauw (`#0F172A`) en helder cyaan/blauw (`#0284C7`)
 
